@@ -1,10 +1,6 @@
 \# Analisis Kasus: Tim dengan 15 Developer
 
-
-
 \## 1. Identifikasi Masalah
-
-
 
 Berdasarkan skenario:
 
@@ -16,11 +12,7 @@ Berdasarkan skenario:
 
 \- Bug production setiap minggu
 
-
-
 \### Masalah Utama:
-
-
 
 | # | Masalah | Dampak |
 
@@ -36,67 +28,39 @@ Berdasarkan skenario:
 
 | 5 | Tidak ada quality gate | Tidak ada standar minimum kualitas |
 
-
-
 \### Akar Masalah:
-
-
 
 \*\*Kurangnya standarisasi proses integrasi kode\*\* — semua developer bekerja tanpa kontrak yang jelas tentang bagaimana kode diintegrasikan.
 
-
-
 \## 2. Standar yang Harus Diterapkan Pertama
 
-
-
 \### Prioritas 1 (Minggu 1-2): Branch Protection + Code Review
-
-
 
 \- Alasan: Menghentikan pendarahan (stop the bleeding). Tanpa ini, semua perbaikan lain akan sia-sia karena main tetap bisa rusak.
 
 \- Aksi: Aktifkan branch protection di main, wajib 1 reviewer.
 
-
-
 \### Prioritas 2 (Minggu 3-4): CI Sederhana
-
-
 
 \- Alasan: Deteksi dini kerusakan build \& test.
 
 \- Aksi: GitHub Actions minimal — lint + test.
 
-
-
 \### Prioritas 3 (Minggu 5-8): Naikkan Coverage Bertahap
-
-
 
 \- Alasan: Tidak bisa langsung 80% dari 25% (terlalu besar lompatan).
 
 \- Aksi: Target +10% per 2 minggu.
 
-
-
 \### Prioritas 4 (Minggu 9-12): Quality Gate + CD
-
-
 
 \- Alasan: Setelah budaya terbentuk, otomasi gate penuh.
 
 \- Aksi: Coverage threshold di CI, auto-deploy ke staging.
 
-
-
 \## 3. Roadmap 3 Bulan
 
-
-
 \### Bulan 1 — Fondasi
-
-
 
 \- \[ ] Aktifkan branch protection di main
 
@@ -108,11 +72,7 @@ Berdasarkan skenario:
 
 \- \[ ] Sosialisasi standar ke tim
 
-
-
 \### Bulan 2 — Peningkatan
-
-
 
 \- \[ ] Coverage naik ke 50%
 
@@ -124,11 +84,7 @@ Berdasarkan skenario:
 
 \- \[ ] Refactor 5 modul paling kritis dengan test
 
-
-
 \### Bulan 3 — Otomasi Penuh
-
-
 
 \- \[ ] Coverage naik ke 70%
 
@@ -140,11 +96,7 @@ Berdasarkan skenario:
 
 \- \[ ] Retrospective \& ukur bug production
 
-
-
 \## 4. Metrik Keberhasilan
-
-
 
 | Metrik | Baseline | Target 3 Bulan |
 
@@ -159,4 +111,3 @@ Berdasarkan skenario:
 | Broken main/bulan | ? | 0 |
 
 | Waktu code review | ? | <4 jam |
-
